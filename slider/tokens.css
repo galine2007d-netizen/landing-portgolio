@@ -1,0 +1,65 @@
+:root {
+/* COLOR */
+--primary: #052838;
+--pressed: #041A24;
+--hover: #0C3D54;
+  
+--secondary: #375360;
+
+--accent: #3F73FF;
+--error: #F55D6D;
+
+--gray400: #999EAD;
+--gray300: #D7DAE2;
+--gray200: #F2F4F8;
+--gray100: #F7F8FA;
+--gray000: #FFFFFF;
+
+
+
+/* FONTS */
+--main-font:Outfit;
+
+
+
+/* SIZES */
+--H1-size:100px;
+--H2-size:64px;
+--H3-size:32px;
+--H4-size:24px;
+--Subtitle-size:16px;
+--BodyXL-size:20px;
+--BodyL-size:16px;
+--BodyM-size:14px;
+--BodyS-size:12px;
+
+
+
+/* LINE HEIGHT */
+--H1-height:110px;
+--H2-height:64px;
+--H3-height:auto;
+--H4-height:auto;
+--Subtitle-height:24px;
+--BodyXL-height:32px;
+--BodyL-height:24px;
+--BodyM-height:20px;
+--BodyS-height:16px;
+
+
+
+/* FONT WEIGHT */
+--Regular:400;
+--SemiBold:600;
+--Bold:700;
+
+--H1-weight:700;
+--H2-weight:700;
+--H3-weight:600;
+--H4-weight:600;
+--Subtitle-weight:600;
+--BodyXL-weight:400;
+--BodyL-weight:400;
+--BodyM-weight:400;
+--BodyS-weight:400;
+}

@@ -1,0 +1,332 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap'); /* font Outfit */
+
+/* For all */
+/* * {
+    font-family: var(--main-font), Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}  */
+
+/* BODY */
+/* body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* BLOCK 2 */
+.block2 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 120px;
+    gap: 60px;
+}
+
+.block2Content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.block2Content h2 {
+    font-size: var(--H2-size);
+    font-weight: var(--H2-weight);
+    line-height: var(--H2-height);
+    color: var(--primary);
+}
+
+.block2Content p {
+    font-size: var(--BodyL-size);
+    font-weight: var(--BodyL-weight);
+    line-height: var(--BodyL-height);
+    color: var(--secondary);
+    max-width: 700px;
+}
+
+/* карточки Портфолио */
+.cardPortfolio:hover {
+    .cardPortfolioText {
+        background-color: var(--hover);
+    }
+}
+.cardPortfolio:active {
+    .cardPortfolioText {
+        background-color: var(--pressed);
+    }
+}
+
+.cardPortfolio {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    border-radius: 12px;
+    overflow: hidden;
+
+    max-width: 544px;
+    width: 100%;
+    min-height: 544px;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.cardP1 { background-image: url(assets/block-2-image-1.webp); }
+.cardP2 { background-image: url(assets/block-2-image-2.webp); }
+.cardP3 { background-image: url(assets/block-2-image-3.webp); }
+.cardP4 { background-image: url(assets/block-2-image-4.webp); }
+.cardP5 { background-image: url(assets/block-2-image-5.webp); }
+.cardP6 { background-image: url(assets/block-2-image-6.webp); }
+
+.cardPortfolioText {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 24px;
+    background-color: var(--primary);
+    min-height: 144px;
+}
+
+.cardPortfolioText h4 {
+    font-size: var(--H4-size);
+    font-weight: var(--H4-weight);
+    line-height: var(--H4-height);
+    color: var(--gray000);
+}
+
+.cardPortfolioText p {
+    font-size: var(--BodyL-size);
+    font-weight: var(--BodyL-weight);
+    line-height: var(--BodyL-height);
+    color: var(--gray300);
+}
+
+.block2Button {
+    display: flex;
+    justify-content: end;
+    margin-top: 40px;
+}
+
+/* BLOCK 4 */
+.block4 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 120px;
+    gap: 60px;
+}
+
+.block4Content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.block4Content h2 {
+    font-size: var(--H2-size);
+    font-weight: var(--H2-weight);
+    line-height: var(--H2-height);
+    color: var(--primary);
+}
+
+.block4Content p {
+    font-size: var(--BodyL-size);
+    font-weight: var(--BodyL-weight);
+    line-height: var(--BodyL-height);
+    color: var(--secondary);
+    max-width: 700px;
+}
+
+/* карточки Партнёры */
+.cardPartners:hover {
+    .cardPartnersText {
+        background-color: var(--hover);
+    }
+}
+.cardPartners:active {
+    .cardPartnersText {
+        background-color: var(--pressed);
+    }
+}
+
+.cardPartners {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    border-radius: 12px;
+    overflow: hidden;
+
+    max-width: 1680px;
+    width: 100%;
+    min-height: 584px;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.cardPartners1 { background-image: url(assets/block-4-image-1.webp); }
+.cardPartners2 { background-image: url(assets/block-4-image-2.webp); }
+.cardPartners3 { background-image: url(assets/block-4-image-3.webp); }
+
+.cardPartnersText {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 24px;
+    background-color: var(--primary);
+    min-height: 208px;
+}
+
+.cardPartnersText h3 {
+    font-size: var(--H3-size);
+    font-weight: var(--H3-weight);
+    line-height: var(--H3-height);
+    color: var(--gray000);
+}
+
+.cardPartnersText p {
+    font-size: var(--BodyXL-size);
+    font-weight: var(--BodyXL-weight);
+    line-height: var(--BodyXL-height);
+    color: var(--gray300);
+    max-width: 800px;
+}
+
+.block4Button {
+    display: flex;
+    justify-content: end;
+    margin-top: 40px;
+}
+
+/* ДЛЯ СЛАЙДЕРА */
+.slider {
+    width: 100%;
+    position: relative;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+}
+
+/* стрелки */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    content: none;
+}
+
+.buttonSwipeLeft,
+.buttonSwipeRight {
+    background: var(--primary);
+    color: #fff;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    top: 37%;
+}
+
+.buttonSwipeLeft:hover,
+.buttonSwipeRight:hover {
+    background: var(--hover);
+}
+
+.buttonSwipeLeft:active,
+.buttonSwipeRight:active {
+    background: var(--pressed);
+}
+
+.buttonSwipeLeft {
+    transform: scaleX(-1);
+    left: -32px;
+}
+.buttonSwipeRight {
+    right: -32px;
+}
+
+/* прогресс бар */
+.portfolio-progress {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.progress-fraction {
+    font-size: var(--BodyL-size);
+    font-weight: var(--BodyL-weight);
+    line-height: var(--BodyL-height);
+    color: var(--primary);
+}
+
+.progress-bar {
+    width: 300px;
+    height: 2px;
+    background: var(--gray300);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--primary);
+    transition: width 0.3s ease;
+}
+
+/* BREAKPOINTS */
+@media (max-width: 1300px) {
+    .cardPortfolio {
+        max-width: 1680px;
+        width: 100%;
+        min-height: 584px;
+    }
+
+    .cardPartnersText h3 {
+        font-size: var(--H4-size);
+        font-weight: var(--H4-weight);
+        line-height: var(--H4-height);
+    }
+
+    .cardPartnersText p {
+        font-size: var(--BodyL-size);
+        font-weight: var(--BodyL-weight);
+        line-height: var(--BodyL-height);
+    }
+
+    .cardPartnersText,
+    .cardPortfolioText {
+        min-height: 144px;
+        padding-bottom: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: none;
+    }
+}
+@media (max-width: 480px){
+    .block4Button {
+    display: flex;
+    margin-top: 40;
+    margin-bottom: 28px;
+}
+    .block2Button {
+    flex-direction: column;
+    justify-content: start;
+    margin-top: 40;
+    margin-bottom: 28px;
+    }
+
+}
